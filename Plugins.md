@@ -11,7 +11,19 @@ defineOption("menuBar", false, function(pm, value) {
 })
 ```
 
-Any state is generally maintained in `pm.mod.your_plugin`
+Any state or exposed methods are generally maintained in `pm.mod.your_plugin`
+
+The plugin can be enabled in a ProseMirror instance by importing the plugin library and including the option in the ProseMirror constructor's option parameter
+
+```
+include { ProseMirror } from "prosemirror"
+include "prosemirror-plugin"
+
+let pm = new ProseMirror({
+  place: document.querySelector("#target"),
+  menuBar: true
+})
+```
 
 Feel free to use https://github.com/mattberkowitz/prosemirror-plugin-base as a starting template. It includes a basic framework and the same tooling that ships with ProseMirror to test/demo against.
 
