@@ -28,4 +28,4 @@ let pm = new ProseMirror({
 Feel free to use https://github.com/mattberkowitz/prosemirror-plugin-base as a starting template. It includes a basic framework and the same tooling that ships with ProseMirror to test/demo against.
 
 ## List of Plugins
-- Find and Replace - find, find all, replace, replace all functionality. ([npm: prosemirror-find-replace](https://www.npmjs.com/package/prosemirror-find-replace)) ([github](https://github.com/mattberkowitz/prosemirror-find-replace))
+- Find and Replace - find, find all, replace, replace all functionality. (prosemirror-find-replace on [npm](https://www.npmjs.com/package/prosemirror-find-replace)) ([github](https://github.com/mattberkowitz/prosemirror-find-replace))
