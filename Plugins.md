@@ -1,0 +1,1 @@
+- Find and Replace - find, find all, replace, replace all functionality. ([npm: prosemirror-find-replace](https://www.npmjs.com/package/prosemirror-find-replace)) ([github](https://github.com/mattberkowitz/prosemirror-find-replace))
