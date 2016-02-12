@@ -25,6 +25,12 @@ let pm = new ProseMirror({
 })
 ```
 
+Alternately, if you want the plugin to run without a parameter you can use the defineOption form
+
+```
+defineOption("name", true, function(pm, old, new, init){ }, true)
+```
+
 Feel free to use https://github.com/mattberkowitz/prosemirror-plugin-base as a starting template. It includes a basic framework and the same tooling that ships with ProseMirror to test/demo against.
 
 ## List of Plugins
